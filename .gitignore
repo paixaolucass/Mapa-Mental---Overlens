@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# API keys — nunca subir
+API USADA.txt
+api usada.txt
+*.env
+.env*
+
+# Editor / OS
+.DS_Store
+Thumbs.db
