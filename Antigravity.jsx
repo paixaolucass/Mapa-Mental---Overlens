@@ -546,7 +546,7 @@ export default function Antigravity() {
         method: "POST",
         headers: { "Content-Type": "application/json", "Authorization": `Bearer ${apiKey}` },
         body: JSON.stringify({
-          model: "gpt-4o",
+          model: "gpt-4o-mini",
           max_tokens: 8192,
           response_format: { type: "json_object" },
           messages: [
